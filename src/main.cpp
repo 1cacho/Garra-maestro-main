@@ -42,7 +42,7 @@
 //#define MM_PER_STEP         0.2f
 #define MM_PER_STEP         0.1f
 
-#define AXIS_LENGTH_MM      675.0f
+#define AXIS_LENGTH_MM      700.0f
 #define AXIS_MAX_STEPS      ((int32_t)(AXIS_LENGTH_MM / MM_PER_STEP))   // 2750 pasos
 #define AXIS_CENTER_STEPS   (AXIS_MAX_STEPS / 2)                         // 1375 pasos = 275 mm
 #define AXIS_HOME_STEPS     0
@@ -93,7 +93,7 @@
 #define MX1_DIR   GPIO_NUM_18
 
 // Motor X2 — lado derecho, montado invertido → se invierte por software
-#define MX2_STEP  GPIO_NUM_16
+#define MX2_STEP  GPIO_NUM_5
 #define MX2_DIR   GPIO_NUM_4
 
 // LCD I2C
